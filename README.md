@@ -56,3 +56,5 @@ http://127.0.0.1:5000/
 - The prediction is a machine-learning demonstration, not a medical diagnosis.
 - If your dataset uses different target labels, the app displays the predicted
   class rather than assuming the meaning of the labels.
+
+<img width="1260" height="681" alt="image" src="https://github.com/user-attachments/assets/86ea2494-e29c-4773-81bd-dd7bbdc3e9c8" />
